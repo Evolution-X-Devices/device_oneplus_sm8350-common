@@ -1,0 +1,24 @@
+[
+  {
+    "repository": "hardware_oplus",
+    "target_path": "hardware/oplus"
+  },
+ {
+    "repository": "TheMuppets/proprietary_vendor_oneplus_sm8350-common",
+    "target_path": "vendor/oneplus/sm8350-common",
+    "branch": "lineage-24.0",
+    "remote": "github-non-los"
+  },
+  {
+    "repository": "LineageOS/android_hardware_pixelworks_interfaces",
+    "target_path": "hardware/pixelworks/interfaces",
+    "branch": "lineage-24.0",
+    "remote": "github-non-los"
+  },
+  {
+    "repository": "LineageOS/android_kernel_oneplus_sm8350",
+    "target_path": "kernel/oneplus/sm8350",
+    "branch": "lineage-24.0",
+    "remote": "github-non-los"
+  }
+]
